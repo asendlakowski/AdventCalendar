@@ -1,7 +1,7 @@
 const questions = {
     dad: [
         {
-            "id": 1,
+            "id": 11,
             "category": "Movies",
             "question": "In the movie 'Elf', what is the first rule of 'The Code of Elves'?",
             "options": [
@@ -121,7 +121,7 @@ const questions = {
             "answer": 1
         },
         {
-            "id": 11,
+            "id": 1,
             "category": "Movies",
             "question": "In Die Hard, what is the name of the building the action takes place in?",
             "options": [
