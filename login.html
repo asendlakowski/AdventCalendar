@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Advent Calendar 2026</title>
+    <script src="script.js" defer></script>
+</head>
+<body class="login-page">
+    <div class="user-login-section">
+        <div class="user-login-box">
+            <img class="santa" src="santa-peaking.png" alt="Santa peeking over the top">
+            <h1 class="p1">Pick your user and enter your password to login</h1>
+            <div class="buttons" id="buttons">
+                <button class="button" id="mom-button">Mom</button>
+                <button class="button" id="dad-button">Dad</button>
+            </div>
+            <div class="password-input" id="password-input" style="display: none;">
+                <div class="password-group" id="mom-password-container" style="display: none;">
+                    <input class="password-field" type="password" id="mom-password-field" placeholder="Please enter your password">
+                    <h2 class="p2" id="mom-hint">Password hint: number of kermit items I have given you_tea place we go to every year (one word, all lowercase)_the first zip code I ever lived in</h2>
+                </div>
+                <div class="password-group" id="dad-password-container" style="display: none;">
+                    <input class="password-field" type="password" id="dad-password-field" placeholder="Please enter your password">
+                    <h2 class="p2" id="dad-hint">Password hint: number of godzilla posters I have given you_where you used to take me after home depot (one word, all lowercase)_the first zip code I ever lived in</h2>
+                </div>
+                <button class="button" id="back-button">Whoops, Wrong Parent</button>
+                <button class="button" id="clear-button">Clear</button>
+                <button class="button" id="submit-button">Submit</button>
+                <a class="p3" id="forgot-button" href="forgot.html">I don't love my daughter and don't know my password</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Advent Calendar</title>
+    <script src="shared.js" defer></script>
+    <script src="questions.js" defer></script>
+    <script src="calendar.js" defer></script>
+</head>
+<body class="dad-page">
+    <div class="intro">
+        <h1 class="p1" style="font-size: 50px;">Answer this holiday-themed question to get your gift for the day!</h1>
+    </div>
+    <div class="cards">
+        <div class="flip-card">
+            <div class="flip-card-inner" id="card-inner">
+                <div class="flip-card-front">
+                    <h1 class="p1" id="question"></h1>
+                    <div class="options" id="options">
+                        <button class="button" id="option-0"></button>
+                        <button class="button" id="option-1"></button>
+                        <button class="button" id="option-2"></button>
+                        <button class="button" id="option-3"></button>
+                    </div>
+                </div>
+                <div class="flip-card-back">
+                    <h1 class="p1" id="result"></h1>
+                    <div class="present" id="present">
+                        <img class="present-top" src="present-box-top.png" alt="">
+                        <img class="present-bottom" src="present-box-bottom.png" alt="Present Box">
+                        <img class="coupon-img" id="coupon-img" alt="Coupon">
+                    </div>
+                    <h2 class="p1" id="incorrect">But it's Christmas, so I will still give you your gift!</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
