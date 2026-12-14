@@ -1,20 +1,18 @@
 const questions = {
     dad: [
         {
-            "id": 11,
-            "category": "Movies",
-            "question": "In the movie 'Elf', what is the first rule of 'The Code of Elves'?",
+            "id": 1,
+            "question": "In Die Hard, what is the name of the building the action takes place in?",
             "options": [
-                "Treat every day like Christmas",
-                "There's room for everyone on the Nice List",
-                "The best way to spread Christmas cheer is singing loud for all to hear",
-                "Never eat yellow snow"
+                "Empire State Building",
+                "Willis Tower",
+                "Nakatomi Plaza",
+                "One World Trade Center"
             ],
-            "answer": 0
+            "answer": 2
         },
         {
             "id": 2,
-            "category": "Music",
             "question": "Which popular Christmas song was originally written for Thanksgiving?",
             "options": [
                 "Deck the Halls",
@@ -26,7 +24,6 @@ const questions = {
         },
         {
             "id": 3,
-            "category": "Traditions",
             "question": "In Miracle on 34th Street (1947), which New York department store employs Kris Kringle?",
             "options": [
                 "Macy's",
@@ -38,7 +35,6 @@ const questions = {
         },
         {
             "id": 4,
-            "category": "Literature",
             "question": "Which crooner's recording of 'White Christmas' is recognised by Guinness World Records as the best-selling physical single of all time?",
             "options": [
                 "Frank Sinatra",
@@ -50,7 +46,6 @@ const questions = {
         },
         {
             "id": 5,
-            "category": "Folklore",
             "question": "How many reindeer pull Santa's sleigh, including Rudolph?",
             "options": [
                 "7",
@@ -62,7 +57,6 @@ const questions = {
         },
         {
             "id": 6,
-            "category": "Food & Drink",
             "question": "What beverage company has been using Santa Claus in its advertising since 1931?",
             "options": [
                 "Pepsi",
@@ -74,7 +68,6 @@ const questions = {
         },
         {
             "id": 7,
-            "category": "Movies",
             "question": "In 'Home Alone', where are the McCallisters going on vacation when they leave Kevin behind?",
             "options": [
                 "London",
@@ -86,7 +79,6 @@ const questions = {
         },
         {
             "id": 8,
-            "category": "Music",
             "question": "According to the song 'The Twelve Days of Christmas', what is given on the seventh day?",
             "options": [
                 "Seven swans a-swimming",
@@ -98,19 +90,17 @@ const questions = {
         },
         {
             "id": 9,
-            "category": "History",
-            "question": "Which U.S. state was the first to declare Christmas an official holiday?",
+            "question": "In Rudolph the Red-Nosed Reindeer (1964), what does Hermey the elf want to be instead of a toymaker?",
             "options": [
-                "Massachusetts",
-                "New York",
-                "Alabama",
-                "Virginia"
+                "Doctor",
+                "Lawyer",
+                "Dentist",
+                "Teacher"
             ],
             "answer": 2
         },
         {
             "id": 10,
-            "category": "Traditions",
             "question": "What color are the berries on a mistletoe plant?",
             "options": [
                 "Red",
@@ -121,34 +111,31 @@ const questions = {
             "answer": 1
         },
         {
-            "id": 1,
-            "category": "Movies",
-            "question": "In Die Hard, what is the name of the building the action takes place in?",
+            "id": 11,
+            "question": "In the movie 'Elf', what is the first rule of 'The Code of Elves'?",
             "options": [
-                "Empire State Building",
-                "Willis Tower",
-                "Nakatomi Plaza",
-                "One World Trade Center"
+                "Treat every day like Christmas",
+                "There's room for everyone on the Nice List",
+                "The best way to spread Christmas cheer is singing loud for all to hear",
+                "Never eat yellow snow"
             ],
-            "answer": 2
+            "answer": 0
         },
         {
             "id": 12,
-            "category": "Movies",
-            "question": "Which carol was first performed in Oberndorf, Austria, in 1818?",
+            "question": "Which 'Best Dad in the World' award winner was born on this day in 1969?",
             "options": [
-                "Silent Night",
-                "O Come, All Ye Faithful",
-                "Hark! The Herald Angels Sing",
-                "Joy to the World"
+                "Ricky Martin",
+                "Jesus",
+                "Stephan Sendlakowski",
+                "Ryan Seacrest"
             ],
-            "answer": 0
+            "answer": 2
         }
     ],
     mom: [
         {
             "id": 1,
-            "category": "Movies",
             "question": "What is the name of the Grinch's dog?",
             "options": [
                 "Max",
@@ -160,19 +147,17 @@ const questions = {
         },
         {
             "id": 2,
-            "category": "Music",
-            "question": "Which popular Christmas song was originally written for Thanksgiving?",
+            "question": "Which carol was first performed in Oberndorf, Austria, in 1818?",
             "options": [
-                "Deck the Halls",
-                "Jingle Bells",
-                "Winter Wonderland",
-                "Silver Bells"
+                "O Come, All Ye Faithful",
+                "Hark! The Herald Angels Sing",
+                "Silent Night",
+                "Joy to the World"
             ],
-            "answer": 1
+            "answer": 2
         },
         {
             "id": 3,
-            "category": "Traditions",
             "question": "In which country did the tradition of putting up a Christmas tree originate?",
             "options": [
                 "England",
@@ -184,7 +169,6 @@ const questions = {
         },
         {
             "id": 4,
-            "category": "Literature",
             "question": "Which actor plays the Prime Minister who dances through Downing Street in Love Actually?",
             "options": [
                 "Colin Firth",
@@ -196,43 +180,39 @@ const questions = {
         },
         {
             "id": 5,
-            "category": "Folklore",
-            "question": "How many reindeer pull Santa's sleigh, including Rudolph?",
+            "question": "In which year did Parliament ban Christmas celebrations in England?",
             "options": [
-                "7",
-                "8",
-                "9",
-                "10"
+                "1647",
+                "1660",
+                "1689",
+                "1707"
             ],
-            "answer": 2
+            "answer": 0
         },
         {
             "id": 6,
-            "category": "Food & Drink",
-            "question": "What beverage company has been using Santa Claus in its advertising since 1931?",
+            "question": "Which of Santa's reindeer is whose name means lightning?",
             "options": [
-                "Pepsi",
-                "Coca-Cola",
-                "Sprite",
-                "Dr Pepper"
-            ],
-            "answer": 1
-        },
-        {
-            "id": 7,
-            "category": "Movies",
-            "question": "In 'Home Alone', where are the McCallisters going on vacation when they leave Kevin behind?",
-            "options": [
-                "London",
-                "Rome",
-                "Paris",
-                "Madrid"
+                "Dasher",
+                "Dancer",
+                "Blitzen",
+                "Vixen"
             ],
             "answer": 2
         },
         {
+            "id": 7,
+            "question": "Which band's 'Last Christmas' was famously kept off the 1984 Christmas number one by Band Aid?",
+            "options": [
+                "Duran Duran",
+                "Culture Club",
+                "Spandau Ballet",
+                "Wham!"
+            ],
+            "answer": 3
+        },
+        {
             "id": 8,
-            "category": "Music",
             "question": "According to the song 'The Twelve Days of Christmas', what is given on the eighth day?",
             "options": [
                 "Eight maids a-milking",
@@ -244,7 +224,6 @@ const questions = {
         },
         {
             "id": 9,
-            "category": "History",
             "question": "Which U.S. state was the first to declare Christmas an official holiday?",
             "options": [
                 "Massachusetts",
@@ -256,7 +235,6 @@ const questions = {
         },
         {
             "id": 10,
-            "category": "Traditions",
             "question": "In which year did Parliament ban Christmas celebrations in England",
             "options": [
                 "1647",
@@ -268,7 +246,6 @@ const questions = {
         },
         {
             "id": 11,
-            "category": "Movies",
             "question": "In The Polar Express, what is the first gift of Christmas?",
             "options": [
                 "A hat that brings snowmen to life",
