@@ -146,7 +146,7 @@ const questions = {
             "answer": 0
         },
         {
-            "id": 2,
+            "id": 6,
             "question": "Which carol was first performed in Oberndorf, Austria, in 1818?",
             "options": [
                 "O Come, All Ye Faithful",
@@ -190,7 +190,7 @@ const questions = {
             "answer": 0
         },
         {
-            "id": 6,
+            "id": 2,
             "question": "Which of Santa's reindeer is whose name means lightning?",
             "options": [
                 "Dasher",
